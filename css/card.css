@@ -1,5 +1,9 @@
 /*card-page: */
 
+Body {
+    background-color: #995853;
+}
+
 * {
     box-sizing: border-box;
     padding: 0;
@@ -9,22 +13,61 @@
 .container {
     display: flex;
     justify-content: center;
-    
+    flex-wrap:nowrap;
 }
 
 .card {
     background-color: #37496D;
     width: 33%;
-    height: 500px;
     margin: 5px;
+    border-radius: 15px;
+    transition: box-shadow 1s ease, transform 1s;
 }
 
 .card-image {
     background-color: black;
     height: 175px;
-    margin-bottom 15px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
 }
 
 .car-1 {
-    background-color: ;
+    background-color: green;
+
+}
+.car-2 {
+    background-color: yellow;
+
+}
+.car-3 {
+    background-color:rebeccapurple ;
+
+}
+
+.card h2{
+    padding: 10px;
+}
+
+.card p {
+    padding: 10px;
+}
+
+.card a {
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    color: black;
+    display:block;
+    text-align: center;
+    margin: 20px 50px;
+    
+}
+
+.card:hover{
+    background-color: black;
+    color :aliceblue;
+    cursor: pointer;
+    transform: scale(1.1);
+    rotate: 5deg;
+    transition: all 1s ease
 }
