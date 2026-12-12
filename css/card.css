@@ -1,7 +1,9 @@
-/*card-page: */
-
-Body {
-    background-color: #995853;
+@font-face {
+    font-family: "Race Sport";
+    src: url("../fonts/race-sport.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+    font-display: swap;
 }
 
 * {
@@ -10,64 +12,95 @@ Body {
     margin: 0;
 }
 
+body {
+    background-color: #332C2C;
+    color: #EBF5EE;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
 .container {
     display: flex;
     justify-content: center;
-    flex-wrap:nowrap;
+    align-items:baseline;
+    min-height: 100vh;
+    flex-wrap: nowrap;
+    margin: 0px 50px 0px 50px
 }
 
 .card {
-    background-color: #37496D;
-    width: 33%;
-    margin: 5px;
+    background-color: #EBF5EE;
+    color: #332C2C;
+    margin:  15px;
     border-radius: 15px;
-    transition: box-shadow 1s ease, transform 1s;
+    overflow: hidden;
+    transition: background-color 250ms ease, color 250ms ease, transform 250ms ease;
 }
 
 .card-image {
-    background-color: black;
-    height: 175px;
+    background-color: #37496D;
+    height: 190px;
     margin-bottom: 15px;
     background-size: cover;
+    background-position: center;
     border-radius: 15px 15px 0 0;
 }
 
 .car-1 {
-    background-color: green;
-
+    background-image: url("../img/iRacing_bild.webp");
 }
+
 .car-2 {
-    background-color: yellow;
-
+    background-color: #995853;
+    background-image: url("../img/gran-turismo-7-daily-races-april-7-13_1b5b32.jpg");
 }
+
 .car-3 {
-    background-color:rebeccapurple ;
-
+    background-color: #332C2C;
+    background-image: url("../img/assote\(2\).webp");
 }
 
-.card h2{
+.card h2 {
+    font-family: "Race Sport", Arial, Helvetica, sans-serif;
     padding: 10px;
+    line-height: 1.25;
 }
 
 .card p {
     padding: 10px;
+    line-height: 1.55;
 }
 
 .card a {
-    background-color: rgb(255, 255, 255);
+    background-color: #FF3723;
     padding: 10px;
-    color: black;
-    display:block;
+    color: #332C2C;
+    display: block;
     text-align: center;
     margin: 20px 50px;
-    
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 250ms ease, color 250ms ease;
 }
 
-.card:hover{
-    background-color: black;
-    color :aliceblue;
-    cursor: pointer;
-    transform: scale(1.1);
-    rotate: 5deg;
-    transition: all 1s ease
+.card a:hover {
+    background-color: #995853;
+    color: #EBF5EE;
+}
+
+.card:hover {
+    background-color: #37496D;
+    color: #EBF5EE;
+    transform: scale(1.03);
+}
+
+.header{
+    background-color: #FF3723;
+    color: #332C2C;
+    text-align: center;
+    margin: 20px 60px;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: "Race Sport";
 }

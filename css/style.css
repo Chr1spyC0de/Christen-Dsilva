@@ -1,50 +1,122 @@
+:root {
+    --red: #FF3723;
+    --blue: #37496D;
+    --brown: #995853;
+    --white: #EBF5EE;
+    --black: #332C2C;
+}
+
 body {
     
     display:grid;
-    height: 100vh;
-    gap: 14px;
-    grid-template-columns: 0.5fr 1fr 1fr 1fr;
-    grid-template-rows: 0.5fr 1fr 2fr 2fr 1fr;
+    height: 100vh;;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 0.5fr 1fr 1fr 1fr 0.5fr;
     grid-template-areas:
-    'hd hd nav nav'
+    'hd nav nav nav'
     'as sn mn mn'
     'as sn mn mn'
     'as sn mn mn'
     'ft ft ft ft'
 }
 
-     
+
 
 header{
     grid-area: hd;
-    background-color:#995853;
+    background-color: var(--black);
+    color: var(--white);
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    border-radius: 5px 0 0 5px;
 }
 
 nav{
     grid-area: nav;
-    background-color: #995853;  
+    background-color: var(--black);
+    color: var(--white);
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border-radius: 0 5px 5px 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-div{
+    display: flex;
+    background-color: var(--red);
+    color: var(--black);
+    text-decoration: none;
+    width: 150px;
+    height: 50px;
+    border-radius: 7px;
+    font-weight: 700;
+    margin: 20px;
+    align-items: center;
+    justify-content:center;
+}
+
+.nav-div:hover{
+    background-color: #37496D;
+    color: #EBF5EE;
+    transform: scale(1.05);
+    transition: all ease 0.3s;
+}
+
+.nav-div h2 {
+    margin: 0;
+}
+
+.brand {
+    gap: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
 main{
     grid-area: mn;
-    background-color:#995853;
+    background-image: url(/img/sim\ racer.webp);
+    margin: 8px;
 }
 
 aside{
     grid-area: as;
-    background-color:#995853;
+    background-color: var(--blue);
+    color: var(--white);
+    margin: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    line-height: 1.6;
 }
 
 footer{
     grid-area: ft;
-    background-color:#995853;
+    background-color: var(--black);
+    color: var(--white);
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    border-radius: 5px;
 }
 
 section{
     grid-area: sn;
-    background-color:#995853;
+    background-color: var(--brown);
+    margin: 8px;
 }
 
+.
 
 
 
