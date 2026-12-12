@@ -23,16 +23,19 @@ body {
     display: flex;
     justify-content: center;
     align-items:baseline;
-    min-height: 100vh;
+    height: auto;
     flex-wrap: nowrap;
     margin: 0px 50px 0px 50px
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
     background-color: #EBF5EE;
     color: #332C2C;
-    margin:  15px;
+    margin: 15px;
     border-radius: 15px;
+    height: 700px;
     overflow: hidden;
     transition: background-color 250ms ease, color 250ms ease, transform 250ms ease;
 }
@@ -62,13 +65,19 @@ body {
 
 .card h2 {
     font-family: "Race Sport", Arial, Helvetica, sans-serif;
-    padding: 10px;
+    font-size: 1.5rem;
+    text-align: center;
+    margin: 10px 15px 0;
+    padding: 14px 10px;
     line-height: 1.25;
 }
 
 .card p {
-    padding: 10px;
-    line-height: 1.55;
+    font-size: 1.1rem;
+    text-align: center;
+    margin: 0 15px;
+    padding: 14px 18px;
+    line-height: 1.7;
 }
 
 .card a {
@@ -77,11 +86,13 @@ body {
     color: #332C2C;
     display: block;
     text-align: center;
-    margin: 20px 50px;
+    
+    margin: auto 50px 15px;
     border-radius: 8px;
     font-weight: 700;
     text-decoration: none;
     transition: background-color 250ms ease, color 250ms ease;
+    
 }
 
 .card a:hover {
@@ -100,6 +111,16 @@ body {
     color: #332C2C;
     text-align: center;
     margin: 20px 60px;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: "Race Sport";
+}
+
+.cards-footer {
+    background-color: #37496D;
+    color: #EBF5EE;
+    text-align: center;
+    margin: 8px 60px 20px;
     padding: 20px;
     border-radius: 8px;
     font-family: "Race Sport";
