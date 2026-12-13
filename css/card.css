@@ -15,8 +15,33 @@
 body {
     background-color: #332C2C;
     color: #EBF5EE;
-    font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
+}
+
+.cards-nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    padding: 14px 5%;
+}
+
+.cards-nav a {
+    display: flex;
+    min-width: 120px;
+    height: 46px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    background-color: #FF3723;
+    color: #332C2C;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 200ms ease, color 200ms ease;
+}
+
+.cards-nav a:hover {
+    background-color: #995853;
+    color: #EBF5EE;
 }
 
 .container {
@@ -64,7 +89,7 @@ body {
 }
 
 .card h2 {
-    font-family: "Race Sport", Arial, Helvetica, sans-serif;
+    font-family: "Race Sport";
     font-size: 1.5rem;
     text-align: center;
     margin: 10px 15px 0;
